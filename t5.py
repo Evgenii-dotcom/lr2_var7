@@ -71,7 +71,7 @@ def demo_serializer():
             "key2": [1, 2, 3]
         },
         "timestamp": datetime.now(),
-        "unique_numbers": {1, 2, 3, 4, 5}  # set
+        "unique_numbers": {1, 2, 3, 4, 5} 
     }
     
     json_string = JSONSerializer.to_json(test_data)
